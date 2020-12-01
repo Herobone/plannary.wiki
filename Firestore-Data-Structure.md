@@ -1,0 +1,8 @@
+- users
+    - username
+        - exams
+            - Each exam by ID
+            - Another Exam
+        - classes
+            - Classes by ID
+            - Another class
